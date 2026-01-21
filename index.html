@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<body onload="pageLoaded()">
+
+    <article>
+    <p id="p1" onmouseenter="firstParaHover(); changeP3();">
+        Hover this paragraph for a surprise
+    </p>
+
+    <p id="p2" ondblclick="p2DoubleClick()">
+        Double-click this paragraph
+    </p>
+
+    <p id="p3">
+        Color will change if you hover the first paragraph.
+    </p>
+
+    <p id="p4" oncopy="p4Click()">
+        Try copying this paragraph
+    </p>
+    </article>
+
+    <script> 
+
+    function pageLoaded() {
+        alert("Welcome to my page!");
+    }
+    function firstParaHover() {
+        document.getElementById("p1").style.backgroundColor = "lightblue";
+    }
+    function changeP3() {
+        document.getElementById("p3").style.backgroundColor = "lightpink";
+    }
+    function p2DoubleClick() {
+        alert("You double-clicked the 2nd paragraph!");
+    }
+    function p4Click() {
+        document.getElementById("p4").style.fontFamily = "courier new";    
+    }
+    </script>
+
+
+</head>
+</body>
+</html>
